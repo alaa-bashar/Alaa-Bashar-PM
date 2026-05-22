@@ -110,7 +110,7 @@ function Hero() {
           </div>
           <div>
             <div className="portrait-card">
-              <img src={window.__resources.portrait} alt="Alaa Bashar — Product Manager" />
+              <img src={"assets/alaa-portrait.png"} alt="Alaa Bashar — Product Manager" />
             </div>
           </div>
         </div>
@@ -247,7 +247,7 @@ function Recognition() {
       <div className="container">
         <div className="recognition">
           <div className="recognition-photo">
-            <img src={window.__resources.msPodium} alt="Alaa speaking at Microsoft Egypt" />
+            <img src={"assets/alaa-microsoft-podium.jpeg"} alt="Alaa speaking at Microsoft Egypt" />
             <span className="recognition-photo-tag">
               <span className="ms-mark">
                 <span className="ms-sq" style={{ background: "#F25022" }}></span>
@@ -270,7 +270,7 @@ function Recognition() {
             <div className="recognition-byline">— Education Sector Lead, Egypt &amp; MENA · Microsoft Egypt HQ</div>
             <a className="media-tile" href="https://www.youtube.com/watch?v=NFg5grQRDKM&t=1s" target="_blank" rel="noopener">
               <div className="media-thumb">
-                <img src={window.__resources.tvInterview} alt="Alaa Bashar on Madrasetna TV" />
+                <img src={"assets/alaa-tv-interview.jpg"} alt="Alaa Bashar on Madrasetna TV" />
                 <span className="media-play">▶</span>
               </div>
               <div className="media-meta">

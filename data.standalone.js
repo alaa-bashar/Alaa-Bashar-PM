@@ -56,7 +56,7 @@ const CASES = [
     role: "UI/UX Designer (Military Service)",
     title: "Designing an enterprise maintenance platform for a national project",
     impactLine: "Designed CIMMS end-to-end — an enterprise maintenance-tracking platform managing thousands of irrigation and water-well assets across the Future of Egypt project.",
-    photo: window.__resources.futureOfEgypt,
+    photo: "assets/future-of-egypt.png",
     photoAlt: "Future of Egypt national project event",
     stats: [
       { num: "1,000s", lbl: "ASSETS TRACKED" },
@@ -88,7 +88,7 @@ const CASES = [
     role: "President",
     title: "Leading 250+ volunteers to deliver 15 initiatives — recognized at Microsoft Egypt HQ",
     impactLine: "Ran a 250-person, multi-team org that delivered 15 shipped initiatives — including a smart-campus partnership with the Microsoft Egypt Education team impacting 90,000+ students.",
-    photo: window.__resources.msWorkshop,
+    photo: "assets/alaa-workshop-audience.jpeg",
     photoAlt: "Alaa presenting workshops at Microsoft Egypt",
     stats: [
       { num: "250+", lbl: "LED" },
@@ -120,7 +120,7 @@ const CASES = [
     role: "Business Development Specialist",
     title: "Generated 50%+ of total revenue across 5 sellers in 4 months",
     impactLine: "Led founder-level sales motion and program launches; generated over half the team's total revenue while owning end-to-end launch, marketing, and sales for two programs.",
-    photo: window.__resources.ertcPresentation,
+    photo: "assets/alaa-ertc-presentation.jpg",
     photoAlt: "Alaa presenting at ERTC Academy",
     stats: [
       { num: "50%+", lbl: "OF REVENUE" },
